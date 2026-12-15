@@ -15,8 +15,9 @@ import sys
 
 # The excuse itself: a contact lens dropped at 8:56, nine minutes spent
 # negotiating with the bathroom floor — a mishap anyone who wears lenses
-# has lived, with the punch in the final words.
-# No alarm clock, no traffic, no oversleeping.
+# has lived, with the punch in the final words. Believable first, funny
+# second, tight throughout, and none of the worn standards: no alarm
+# clock, no traffic, no oversleeping.
 LINE = (
     "Sorry — I dropped a contact lens at 8:56 and spent nine minutes "
     "negotiating with the bathroom floor."
