@@ -21,7 +21,7 @@ import sys
 # anyone who wears lenses has lived, punch in the final words.
 # Believable first, funny second, tight throughout, and none
 # of the worn standards: no alarm clock, no traffic, no
-# oversleeping.
+# oversleeping. One line, exactly as it would be sent.
 LINE = (
     "Sorry — I dropped a contact lens at 8:56 and spent "
     "nine minutes negotiating with the bathroom floor."
